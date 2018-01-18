@@ -2,6 +2,10 @@ Welcome to the McTranslatePlusPlus wiki!
 
 # Directory
 
+[User Setup](https://github.com/cbroshin101/McTranslatePlusPlus/wiki#code-setup-with-a-minecraft-server)
+
+[Code Setup (With a Minecraft Server)](https://github.com/cbroshin101/McTranslatePlusPlus/wiki#code-setup-with-a-minecraft-server)
+
 ## User Setup
 
 ### For use with a Minecraft server running CraftBukkit/Bukkit/Spigot/PaperSpigot
@@ -14,7 +18,7 @@ Welcome to the McTranslatePlusPlus wiki!
 
 Note: If the 'config.yml' file fails to load or the 'api_key' cannot be loaded, the API key will be reset, and you will have to provide the new credentials to all the plugins that utilize the plugin's libraries.
 
-## Code setup (With a Minecraft Server)
+## Code Setup (With a Minecraft Server)
 
 ### Steps
 
