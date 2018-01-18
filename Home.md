@@ -2,7 +2,7 @@ Welcome to the McTranslatePlusPlus wiki!
 
 # Directory
 
-### 
+### [Video Tutorial](https://github.com/cbroshin101/McTranslatePlusPlus/wiki#video-tutorial)
 
 ### [Dependencies](https://github.com/cbroshin101/McTranslatePlusPlus/wiki#dependencies-1)
 
