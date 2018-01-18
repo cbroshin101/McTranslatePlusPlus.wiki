@@ -2,9 +2,14 @@ Welcome to the McTranslatePlusPlus wiki!
 
 # Directory
 
+### [Dependencies]()
+
 ### [User Setup](https://github.com/cbroshin101/McTranslatePlusPlus/wiki#code-setup-with-a-minecraft-server)
 
 ### [Code Setup (With a Minecraft Server)](https://github.com/cbroshin101/McTranslatePlusPlus/wiki#code-setup-with-a-minecraft-server)
+
+## Dependencies
+[https://www.dropbox.com/s/6q8snsy6yrdjt25/mctranslateplusplus_lib.zip?dl=1](https://www.dropbox.com/s/6q8snsy6yrdjt25/mctranslateplusplus_lib.zip?dl=1)
 
 ## User Setup
 
