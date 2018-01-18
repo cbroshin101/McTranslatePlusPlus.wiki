@@ -20,4 +20,26 @@ Note: If the 'config.yml' file fails to load or the 'api_key' cannot be loaded, 
 
 1 - Add the jar for this artifact into your class path.
 
-2 - Store an object (Preferably in your Main.java/App.java) with the Object type 'McTranslate
+2 - Store an object (Preferably in your Main.java/App.java) with the Object type 'McTranslate' (Must be accessible wherever you want to translate any item.) Also create a String called 'api_key' and create a getter and setter for the variable. 
+
+`public static McTranslate translate;`
+
+`private String api_key;`
+
+4 - Declare the function with the plugin and set 'translate' to the new Object.
+
+`translate = new McTranslate(this.getPlugin(), this.getApiKey());`
+
+5 - To translate a string on runtime, and not save it to a file, use the method below:
+
+`translate.translateRuntime(String message, McLang source, McLang target);`
+
+6 - To get and set a string for a specific language to your 'lang_FR.yml' file from english for example, use the methods below:
+
+`translate.translateToFile("Messages.hello", "Hello", McLang.EN, McLang.FR);`
+
+`Output in file -> Messages.hello : Bonjour`
+
+`translate.getTranslationFromFile("Messages.hello", McLang.FR);
+
+`Returns -> "Bonjour" as String`
