@@ -1,0 +1,1 @@
+Rhetorical Software 2011-2018
